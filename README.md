@@ -8,4 +8,4 @@ The Kuramoto model tracks the collective phase dynamics of the oscillator popula
 
 ## References
 - Kuramoto, Y. (1984)
-- 
+
