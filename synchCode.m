@@ -1,4 +1,4 @@
-% This code test the system of ERMs
+% This code simulates the system of ERMs
 % Hitesh Ghera, University of Maryland
 clear; clc
 
