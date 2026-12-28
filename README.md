@@ -1,5 +1,5 @@
 # Kuramoto Networks
-Matlab implementation of the Kuramoto model for current research into synchronization dynamics. At the University of Maryland. 
+Matlab implementation of the Kuramoto model for current research into synchronization dynamics at the University of Maryland. 
 
 # About the Model
 Kuramoto model is a mathematical model describing synchronization of weakly coupled oscillators.
